@@ -82,11 +82,11 @@ Currently studying at **42**, focusing on **systems, low-level programming, and 
 
 ---
 
-## 📊 GitHub Stats
+<!-- ## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=canarddu38" alt="GitHub Streak Stats" />
-</p>
+</p> -->
 
 ---
 
