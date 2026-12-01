@@ -2,6 +2,23 @@
 
 <p align="center"><em>Low-level developer • Cybersecurity enthusiast • 42 student</em></p>
 
+<div align="center" style="width: 100%; text-align: center;">
+  <a align="center" href="https://www.linkedin.com/in/jules-clement-massonnat">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin">
+  </a>
+  
+  <a align="center" href="https://app.hackthebox.com/users/1054071">
+    <img src="https://img.shields.io/badge/HackTheBox-%239fef00.svg?style=for-the-badge&logo=hackthebox&logoColor=black" alt="HackTheBox">
+  </a>
+
+  <a align="center" href="https://portfolio.4re5.com">
+    <img src="https://img.shields.io/badge/PortFolio-323232?style=for-the-badge&logo=linkedin&logoColor=white" alt="Portfolio">
+  </a>
+  
+  <img src="https://komarev.com/ghpvc/?username=canarddu38&color=red&style=for-the-badge" alt="Visitors">
+
+</div>
+
 ---
 
 ## 🧠 About Me
@@ -62,20 +79,6 @@ Currently studying at **42**, focusing on **systems, low-level programming, and 
 - <img src="https://github.com/4RE5group/4re5group.github.io/blob/main/favicon.png?raw=true" width="20"/> **[Virtual Arch](https://github.com/4RE5group/virtualArch)** — a complete virtual **computer architecture** emulated in pure javascript :fire:
 - <img src="https://avatars.githubusercontent.com/u/136185636?s=48&v=4" width="20"/> **[d3m0n_c1](https://github.com/d3m0n-project/d3m0n_c1)** — the **first phone made for hackers**
 - <img src="https://github.com/4RE5group/4re5group.github.io/blob/main/favicon.png?raw=true" width="20"/> **[4re5 decompiler](https://github.com/4RE5group/4re5-decompiler)** — an opensource binary decompiler
----
-
-## 🧩 Connect with Me
-
-<a href="https://app.hackthebox.com/users/1054071">
-  <img src="https://img.shields.io/badge/HackTheBox-%239fef00.svg?style=for-the-badge&logo=hackthebox&logoColor=black" alt="HackTheBox">
-</a>
-
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jules-clement-massonnat)
-
-
-
-![Visitors](https://komarev.com/ghpvc/?username=canarddu38&color=red&style=for-the-badge)
-
 
 ---
 
