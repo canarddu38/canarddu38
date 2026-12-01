@@ -1,7 +1,5 @@
 <h1 align="center"><b>Hi , I'm 0x262d </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
-<p align="center"><em>Low-level developer • Cybersecurity enthusiast • 42 student</em></p>
-
 <div align="center" style="width: 100%; text-align: center;">
   <a align="center" href="https://www.linkedin.com/in/jules-clement-massonnat">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin">
@@ -16,8 +14,9 @@
   </a>
   
   <img src="https://komarev.com/ghpvc/?username=canarddu38&color=red&style=for-the-badge" alt="Visitors">
-
 </div>
+
+<p align="center"><em>Low-level developer • Cybersecurity enthusiast • 42 student</em></p>
 
 ---
 
@@ -44,11 +43,11 @@ Currently studying at **42**, focusing on **systems, low-level programming, and 
   
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Rust](https://img.shields.io/badge/rust-%23d34516.svg?style=for-the-badge&logo=rust&logoColor=white)
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
 ![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/powershell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
 ![ASM](https://img.shields.io/badge/x86_64%20Assembly-%238a6df2.svg?style=for-the-badge&logo=amd&logoColor=white)
-![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white)
 
 
 ---
@@ -58,6 +57,7 @@ Currently studying at **42**, focusing on **systems, low-level programming, and 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![TypeScript](https://img.shields.io/badge/typescript-%23323330.svg?style=for-the-badge&logo=typescript&logoColor=%233178c6)
 
 **Back-End:**
   
@@ -75,10 +75,10 @@ Currently studying at **42**, focusing on **systems, low-level programming, and 
 
 ## 🚀 Current Projects
 
-- <img src="https://raw.githubusercontent.com/canarddu38/DUCKSPLOIT/root/images/icon-nobg.png" width="20"/> **[DuckSploit](https://github.com/canarddu38/DUCKSPLOIT)** — a cross-platform **hacking framework** based on reverse-shell technology
-- <img src="https://github.com/4RE5group/4re5group.github.io/blob/main/favicon.png?raw=true" width="20"/> **[Virtual Arch](https://github.com/4RE5group/virtualArch)** — a complete virtual **computer architecture** emulated in pure javascript :fire:
-- <img src="https://avatars.githubusercontent.com/u/136185636?s=48&v=4" width="20"/> **[d3m0n_c1](https://github.com/d3m0n-project/d3m0n_c1)** — the **first phone made for hackers**
-- <img src="https://github.com/4RE5group/4re5group.github.io/blob/main/favicon.png?raw=true" width="20"/> **[4re5 decompiler](https://github.com/4RE5group/4re5-decompiler)** — an opensource binary decompiler
+- <img src="https://raw.githubusercontent.com/canarddu38/DUCKSPLOIT/root/images/icon-nobg.png" width="20"/> **[DuckSploit](https://github.com/canarddu38/DUCKSPLOIT)** - a cross-platform **hacking framework** based on reverse-shell technology
+- <img src="https://github.com/4RE5group/4re5group.github.io/blob/main/favicon.png?raw=true" width="20"/> **[Virtual Arch](https://github.com/4RE5group/virtualArch)** - a complete virtual **computer architecture** emulated in pure javascript :fire:
+- <img src="https://avatars.githubusercontent.com/u/136185636?s=48&v=4" width="20"/> **[d3m0n_c1](https://github.com/d3m0n-project/d3m0n_c1)** - the **first phone made for hackers**
+- <img src="https://github.com/4RE5group/4re5group.github.io/blob/main/favicon.png?raw=true" width="20"/> **[4re5 decompiler](https://github.com/4RE5group/4re5-decompiler)** - an opensource binary decompiler
 
 ---
 
